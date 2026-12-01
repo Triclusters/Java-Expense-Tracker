@@ -191,4 +191,4 @@ All four MVP features and the additional category filtering feature have been im
 
 ## Demo Video
 
-[Demo Video](https://www.youtube.com/watch?v=V-cQQB9VAVw)
+[Demo Video](https://youtu.be/x7F-8QsTRT4)
